@@ -1,0 +1,43 @@
+Ananya Sharma
+Final-year B.E. Computer Science, BMSIT&M
+Email: ananya.sharma@example.com | Phone: 9876543210 | GitHub: github.com/ananyas
+
+SUMMARY
+Final-year computer science student interested in data and full-stack work.
+Built and shipped three projects using React and Python; completed a summer
+internship building reporting dashboards.
+
+SKILLS
+Python, JavaScript, React, Node.js, SQL, MongoDB, NumPy, Pandas,
+Machine Learning, Git, FastAPI, REST APIs, Excel, Communication, Problem Solving
+
+EDUCATION
+B.E. Computer Science and Engineering, BMS Institute of Technology, 2023 - 2027
+CGPA: 8.6/10
+Pre-University: Sri Chaitanya PU College, 2021 - 2023, 94%
+
+EXPERIENCE
+Data & Reporting Intern — Meridian Retail Services (Jun 2025 - Aug 2025)
+- Built 6 weekly sales dashboards in Excel and Power BI used by 3 regional managers
+- Wrote SQL queries to reconcile inventory data, cutting manual reconciliation from 4 hours to 30 minutes per week
+- Automated report generation with Python scripts and pandas, saving ~10 hours per month
+
+PROJECTS
+Campus Events Portal — React, Node.js, MongoDB (Feb 2026 - Apr 2026)
+- Developed a full-stack event registration portal used by 400+ students during college fest
+- Implemented JWT auth, REST APIs, and an admin dashboard for organisers
+
+Leaf Disease Classifier — Python, PyTorch, NumPy (Sep 2025 - Nov 2025)
+- Trained a CNN on 4,000 labelled leaf images reaching 91% validation accuracy
+- Deployed a demo with Streamlit and documented the experiment in a README
+
+Expense Tracker CLI — Python, SQLite (Jan 2025)
+- Built a command-line expense tracker with monthly summaries and CSV export
+- Wrote 20 unit tests with pytest covering parsing and summary logic
+
+ACHIEVEMENTS
+- Winner, college hackathon 2025 (48-hour build, team of 4)
+- Top 5%, Data Structures course cohort
+
+CERTIFICATIONS
+- Machine Learning Specialization (online course), 2025

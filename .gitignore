@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated ML data and models
+backend/ml/data/raw/*
+backend/ml/data/processed/*
+backend/ml/models/*.joblib
+backend/ml/models/*.pkl
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

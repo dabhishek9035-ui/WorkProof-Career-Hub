@@ -1,0 +1,29 @@
+SAMPLE OFFER B — for demo only (clean offer, planted positives)
+
+Subject: Internship Offer — Data Analyst Intern, Kaveri Analytics
+
+Hi Ananya,
+
+Following your application through our campus process, we are pleased
+to offer you the position of Data Analyst Intern at Kaveri Analytics
+Pvt Ltd.
+
+Role: Data Analyst Intern
+Company: Kaveri Analytics Pvt Ltd
+Location: Chennai (Remote for the first month)
+Duration: 3 months, full time
+Stipend: ₹12,000 per month, paid on the 1st of every month to your bank account
+
+What you will work on:
+- Cleaning and analysing client datasets in SQL and Excel
+- Building weekly dashboards in Power BI with your mentor
+- Presenting findings at Friday reviews
+
+Your mentor: Priya Raghavan, Senior Analyst (8 years in retail analytics).
+There is no fee of any kind at any stage of this internship.
+
+Website: https://www.kaverianalytics.com
+Contact: careers@kaverianalytics.com
+
+You have until 5 November to confirm, and we are happy to answer any
+questions from your placement officer in the meantime.

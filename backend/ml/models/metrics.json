@@ -1,0 +1,150 @@
+{
+  "matcher": {
+    "model": "matcher",
+    "algorithm": "TF-IDF vectorizer fit on real postings (vocabulary/IDF) + role-centroid retrieval",
+    "trained_at": "2026-10-27T18:12:41+00:00",
+    "corpus": {
+      "naukri_descriptions": 19530,
+      "naukri_source_rows": 96659,
+      "resumes": 962,
+      "vocabulary_size": 99988
+    },
+    "retrieval_eval": {
+      "rank1": 0.9938,
+      "top3": 0.9958,
+      "n": 962
+    },
+    "skill_weight_summary": {
+      "skills": 76,
+      "most_rare": [
+        [
+          "C",
+          2.0
+        ],
+        [
+          "PostgreSQL",
+          2.0
+        ],
+        [
+          "REST APIs",
+          2.0
+        ],
+        [
+          "Power BI",
+          2.0
+        ],
+        [
+          "Data Analysis",
+          2.0
+        ]
+      ],
+      "most_common": [
+        [
+          "Python",
+          0.5
+        ],
+        [
+          "Java",
+          0.5
+        ],
+        [
+          "SQL",
+          0.5
+        ],
+        [
+          "Machine Learning",
+          0.5
+        ],
+        [
+          "Agile",
+          0.5
+        ]
+      ]
+    },
+    "limitations": "Cosine similarity measures lexical overlap in a real-postings vocabulary \u2014 it does not understand meaning the way a large language model would. It is combined with the role classifier and the deterministic evidence checks, never used alone.",
+    "training_seconds": 64.4
+  },
+  "role_clf": {
+    "model": "role_clf",
+    "algorithm": "TF-IDF (word 1-2 grams, sublinear) + calibrated logistic regression",
+    "trained_at": "2026-10-27T18:14:28+00:00",
+    "dataset": {
+      "name": "Resume Dataset \u2014 962 labelled resumes (Kaggle mirror)",
+      "resumes": 962,
+      "roles": 25,
+      "roles_list": [
+        "Advocate",
+        "Arts",
+        "Automation Testing",
+        "Blockchain",
+        "Business Analyst",
+        "Civil Engineer",
+        "Data Science",
+        "Database",
+        "DevOps Engineer",
+        "DotNet Developer",
+        "ETL Developer",
+        "Electrical Engineering",
+        "HR",
+        "Hadoop",
+        "Health and fitness",
+        "Java Developer",
+        "Mechanical Engineer",
+        "Network Security Engineer",
+        "Operations Manager",
+        "PMO",
+        "Python Developer",
+        "SAP Developer",
+        "Sales",
+        "Testing",
+        "Web Designing"
+      ]
+    },
+    "cv_accuracy": 0.9948,
+    "cv_macro_f1": 0.9939,
+    "cv_top3_accuracy": 0.9969,
+    "limitations": "962 resumes, mostly IT roles; the classifier only recognises role families seen in training and says so by reporting its confidence. It predicts what the resume text reads as \u2014 not whether the candidate is good.",
+    "training_seconds": 105.2
+  },
+  "fraud_clf": {
+    "model": "fraud_clf",
+    "algorithm": "TF-IDF (word 1-2 grams, sublinear) + calibrated logistic regression",
+    "trained_at": "2026-10-27T18:15:06+00:00",
+    "dataset": {
+      "name": "EMSCAD \u2014 Real / Fake Job Posting Prediction (Kaggle mirror)",
+      "train_postings": 10816,
+      "validation_postings": 1909,
+      "test_postings": 3182,
+      "fraud_rate": 0.0433
+    },
+    "test_roc_auc": 0.9626,
+    "test_average_precision": 0.7738,
+    "val_roc_auc": 0.9367,
+    "operating_point": {
+      "threshold": 0.5,
+      "precision": 0.8681,
+      "recall": 0.5725,
+      "f1": 0.69,
+      "false_positives_on_real_postings": 12,
+      "false_negative_rate": 0.4275,
+      "true_positives": 79,
+      "true_negatives": 3032,
+      "false_positives": 12,
+      "false_negatives": 59
+    },
+    "high_severity_point": {
+      "threshold": 0.8,
+      "precision": 0.963,
+      "recall": 0.3768,
+      "f1": 0.5417,
+      "false_positives_on_real_postings": 2,
+      "false_negative_rate": 0.6232,
+      "true_positives": 52,
+      "true_negatives": 3042,
+      "false_positives": 2,
+      "false_negatives": 86
+    },
+    "limitations": "Trained on 2012-2020 English postings scraped from classified sites; fraud patterns evolve, so the classifier is one signal among ten deterministic checks, never a verdict. Its calibration was measured on the held-out test split, not on live offers.",
+    "training_seconds": 21.8
+  }
+}

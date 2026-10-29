@@ -1,0 +1,26 @@
+Full Stack Developer Intern — Kaveri Analytics (Chennai / Hybrid)
+
+About the role
+We are looking for a full stack developer intern to join our product team.
+You will build internal tools and client-facing dashboards end to end.
+
+What you'll do
+- Develop features in React and Node.js across our internal product suite
+- Design MongoDB schemas and write efficient queries
+- Build and consume REST APIs
+- Write unit tests and participate in code reviews
+- Work with Docker containers during deployment
+
+Requirements
+- Strong JavaScript fundamentals and familiarity with React
+- Experience building at least one project with Node.js and MongoDB
+- Basic understanding of REST APIs and Git workflows
+- Exposure to Docker or cloud platforms (AWS) is a plus
+- Good communication skills; able to work with a mentor's feedback
+
+Nice to have
+- TypeScript, FastAPI, or data visualisation experience
+
+Details
+- 6-month internship with pre-placement offer potential
+- Stipend: ₹15,000 per month

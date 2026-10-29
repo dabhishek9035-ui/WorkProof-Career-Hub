@@ -1,0 +1,42 @@
+[
+  {
+    "name": "AICTE National Internship Portal",
+    "url": "https://internship.aicte-india.org/",
+    "note": "Official government portal; applications through its service are free."
+  },
+  {
+    "name": "PM Internship Scheme",
+    "url": "https://pminternship.mca.gov.in/",
+    "note": "Official Government of India internship portal."
+  },
+  {
+    "name": "TCS Careers",
+    "url": "https://www.tcs.com/careers",
+    "note": "Official Tata Consultancy Services careers page."
+  },
+  {
+    "name": "Infosys Careers",
+    "url": "https://www.infosys.com/careers/",
+    "note": "Official Infosys careers page."
+  },
+  {
+    "name": "Wipro Careers",
+    "url": "https://careers.wipro.com/",
+    "note": "Official Wipro careers page."
+  },
+  {
+    "name": "Accenture India Careers",
+    "url": "https://www.accenture.com/in-en/careers",
+    "note": "Official Accenture India careers page."
+  },
+  {
+    "name": "Zoho Careers",
+    "url": "https://www.zoho.com/careers/",
+    "note": "Official Zoho careers page."
+  },
+  {
+    "name": "Freshworks Careers",
+    "url": "https://www.freshworks.com/company/careers/",
+    "note": "Official Freshworks careers page."
+  }
+]
